@@ -1,5 +1,5 @@
 window.TARIFFS = {
-  "generated_at": "2026-12-03 04:10",
+  "generated_at": "2026-12-04 05:31",
   "source": "ΡΑΑΕΥ / energycost.gr",
   "is_sample": false,
   "regulated_estimate_eur_per_kwh": {
@@ -1083,6 +1083,22 @@ window.TARIFFS = {
         "available": false
       },
       {
+        "prov": "VOLTON",
+        "name": "Volton Blue Flat 24M BF",
+        "type": "fixed",
+        "fixed": 0.0,
+        "rate": 0.13,
+        "rate_base": 0.28,
+        "fixed_base": 15.9,
+        "fixed_disc": 0.0,
+        "rate_disc": 0.13,
+        "has_discount": true,
+        "disc_cond": "Συνέπεια 53.57%",
+        "duration": "24",
+        "notes": "",
+        "available": false
+      },
+      {
         "prov": "ΔΕΗ",
         "name": "My Home Online 11.26",
         "type": "fixed",
@@ -1096,7 +1112,23 @@ window.TARIFFS = {
         "disc_cond": "",
         "duration": "12",
         "notes": "Προωθητική έκπτωση 0,045€/kWh (Ζώνη Κανονικής Χρέωσης) και 0,035€/kWh (Ζώνη Μειωμένης Χρέωσης) για συμβάσεις που ενεργοποιούνται από 01.11.2026 έως 30.11.2026. Δωρεάν υπηρεσία Green Pass για 2 μήνες έως 31.11.2026. Μετά το πέρας των 2 μηνών η χρέωση είναι 0,95€/μήνα συν ΦΠΑ 6%. Εξόφληση λογαριασμών μόνο με πάγια εντολή.",
-        "available": true
+        "available": false
+      },
+      {
+        "prov": "ΔΕΗ",
+        "name": "myHomeEnterTwo 10.26",
+        "type": "fixed",
+        "fixed": 8.82,
+        "rate": 0.1519,
+        "rate_base": 0.155,
+        "fixed_base": 9.0,
+        "fixed_disc": 8.82,
+        "rate_disc": 0.1519,
+        "has_discount": true,
+        "disc_cond": "Πάγια Εντολή",
+        "duration": "24",
+        "notes": "Εμπορικά διαθέσιμο έως και 08.11.2026. Δωρεάν υπηρεσία Green Pass για 2 μήνες. Μετά το πέρας των 2 μηνών η χρέωση είναι 0,95€/μήνα συν ΦΠΑ 6%.",
+        "available": false
       },
       {
         "prov": "VOLTON",
@@ -1367,7 +1399,7 @@ window.TARIFFS = {
         "has_discount": true,
         "disc_cond": "Πάγια Εντολή",
         "duration": "12",
-        "notes": "Υπολογισμός της έκπτωσης επί των Χρεώσεων Προμήθειας στους εκκαθαριστικούς λογαριασμούς. Δεν προσφέρεται σε πελάτες με ενεργό ενεργειακό συμψηφισμό ή τηλεμετρούμενο μετρητή.",
+        "notes": "Εμπορικά διαθέσιμο έως και 15.11.2026.Υπολογισμός της έκπτωσης επί των Χρεώσεων Προμήθειας στους εκκαθαριστικούς λογαριασμούς. Δεν προσφέρεται σε πελάτες με ενεργό ενεργειακό συμψηφισμό ή τηλεμετρούμενο μετρητή.",
         "available": false
       },
       {
@@ -1659,22 +1691,6 @@ window.TARIFFS = {
         "available": false
       },
       {
-        "prov": "ΔΕΗ",
-        "name": "myHomeEnterTwo 10.26",
-        "type": "fixed",
-        "fixed": 8.82,
-        "rate": 0.1519,
-        "rate_base": 0.155,
-        "fixed_base": 9.0,
-        "fixed_disc": 8.82,
-        "rate_disc": 0.1519,
-        "has_discount": true,
-        "disc_cond": "Πάγια Εντολή",
-        "duration": "24",
-        "notes": "Εμπορικά διαθέσιμο έως και 08.11.2026. Δωρεάν υπηρεσία Green Pass για 2 μήνες. Μετά το πέρας των 2 μηνών η χρέωση είναι 0,95€/μήνα συν ΦΠΑ 6%.",
-        "available": false
-      },
-      {
         "prov": "NRG",
         "name": "nrg fixed on time advanced 3.0",
         "type": "fixed",
@@ -1737,6 +1753,22 @@ window.TARIFFS = {
         "duration": "12",
         "notes": "",
         "available": false
+      },
+      {
+        "prov": "ΔΕΗ",
+        "name": "myHome EnterTwo 11.26",
+        "type": "fixed",
+        "fixed": 8.82,
+        "rate": 0.17542,
+        "rate_base": 0.179,
+        "fixed_base": 9.0,
+        "fixed_disc": 8.82,
+        "rate_disc": 0.17542,
+        "has_discount": true,
+        "disc_cond": "Πάγια Εντολή",
+        "duration": "24",
+        "notes": "Δωρεάν υπηρεσία Green Pass για 2 μήνες. Μετά το πέρας των 2 μηνών η χρέωση είναι 0,95€/μήνα συν ΦΠΑ 6%.",
+        "available": true
       },
       {
         "prov": "VOLTON",
@@ -2088,6 +2120,22 @@ window.TARIFFS = {
         "disc_cond": "Συνέπεια 37.5%",
         "duration": "12",
         "notes": "",
+        "available": true
+      },
+      {
+        "prov": "ΔΕΗ",
+        "name": "myHome Plan 11.26",
+        "type": "fixed",
+        "fixed": 7.35,
+        "rate": 0.17542,
+        "rate_base": 0.179,
+        "fixed_base": 7.5,
+        "fixed_disc": 7.35,
+        "rate_disc": 0.17542,
+        "has_discount": true,
+        "disc_cond": "Πάγια Εντολή",
+        "duration": "12",
+        "notes": "Υπολογισμός της έκπτωσης επί των Χρεώσεων Προμήθειας στους εκκαθαριστικούς λογαριασμούς. Το προϊόν διατίθεται σε οικιακούς πελάτες με ισχύ παροχής έως 25 kVA, δικαιούχους Κοινωνικού Οικιακού Τιμολογίου ή Τιμολογίου Υπηρεσιών Αλληλεγγύης και Ευάλωτους Πελάτες, εφόσον διαθέτουν μη τηλεμετρούμενους μετρητές. Δεν προσφέρεται σε πελάτες με τηλεμετρούμενο μετρητή ή ενεργό ενεργειακό συμψηφισμό.",
         "available": true
       },
       {
@@ -2622,11 +2670,11 @@ window.TARIFFS = {
         "prov": "ΗΡΩΝ",
         "name": "Yellow One Home 2",
         "type": "float",
-        "fixed": 0.0,
+        "fixed": 5.0,
         "rate": 0.33728,
         "rate_base": 0.36068,
         "fixed_base": 5.0,
-        "fixed_disc": 0.0,
+        "fixed_disc": 5.0,
         "rate_disc": 0.33728,
         "has_discount": true,
         "disc_cond": "Συνέπεια",
@@ -4205,6 +4253,22 @@ window.TARIFFS = {
         "available": true
       },
       {
+        "prov": "ΔΕΗ",
+        "name": "myBusinessEnter 11.26",
+        "type": "fixed",
+        "fixed": 8.82,
+        "rate": 0.1911,
+        "rate_base": 0.195,
+        "fixed_base": 9.0,
+        "fixed_disc": 8.82,
+        "rate_disc": 0.1911,
+        "has_discount": true,
+        "disc_cond": "Πάγια Εντολή",
+        "duration": "12",
+        "notes": "Για παροχές με εγκατεστημένη ισχύ έως 35 kVA",
+        "available": true
+      },
+      {
         "prov": "ENERWAVE",
         "name": "Reward Stable for Business Γ22-Γ23",
         "type": "fixed",
@@ -5631,6 +5695,22 @@ window.TARIFFS = {
         "available": false
       },
       {
+        "prov": "ΔΕΗ",
+        "name": "myHomeGasControl 11.26",
+        "type": "fixed",
+        "fixed": 14.9,
+        "rate": 0.0649,
+        "rate_base": 0.0649,
+        "fixed_base": 14.9,
+        "fixed_disc": null,
+        "rate_disc": null,
+        "has_discount": false,
+        "disc_cond": "",
+        "duration": "18",
+        "notes": "Mηδενική εγγύηση για νέους πελάτες έως 31.12.2026",
+        "available": true
+      },
+      {
         "prov": "VOLTON",
         "name": "Volton Gas Home Dual",
         "type": "float",
@@ -5709,6 +5789,22 @@ window.TARIFFS = {
         "duration": "Αορίστου Διάρκειας",
         "notes": "",
         "available": false
+      },
+      {
+        "prov": "ΔΕΗ",
+        "name": "myΒuilding GasControl 11.26",
+        "type": "fixed",
+        "fixed": 14.9,
+        "rate": 0.0799,
+        "rate_base": 0.0799,
+        "fixed_base": 14.9,
+        "fixed_disc": null,
+        "rate_disc": null,
+        "has_discount": false,
+        "disc_cond": "",
+        "duration": "18",
+        "notes": "",
+        "available": true
       },
       {
         "prov": "VOLTON",
@@ -5936,7 +6032,7 @@ window.TARIFFS = {
       },
       {
         "prov": "VOLTON",
-        "name": "KEN Gas Home Free",
+        "name": "Volton Gas Home Free",
         "type": "float",
         "fixed": 4.0,
         "rate": 0.09448,
