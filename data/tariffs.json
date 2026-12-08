@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 05:31",
+  "generated_at": "2026-12-08 15:51",
   "source": "ΡΑΑΕΥ / energycost.gr",
   "is_sample": false,
   "regulated_estimate_eur_per_kwh": {
@@ -859,6 +859,22 @@
         "available": false
       },
       {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable Max 24M",
+        "type": "fixed",
+        "fixed": 15.9,
+        "rate": 0.119,
+        "rate_base": 0.26,
+        "fixed_base": 15.9,
+        "fixed_disc": 15.9,
+        "rate_disc": 0.119,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.141 €/kWh",
+        "duration": "24",
+        "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 22/09 έως τις 09/10/2026. Υφίσταται έκπτωση συνέπειας 0,141€/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": false
+      },
+      {
         "prov": "NRG",
         "name": "nrg fixed on time advanced 2.0",
         "type": "fixed",
@@ -1320,7 +1336,7 @@
         "disc_cond": "Συνέπεια 50%",
         "duration": "24",
         "notes": "",
-        "available": true
+        "available": false
       },
       {
         "prov": "VOLTON",
@@ -1723,6 +1739,22 @@
         "available": false
       },
       {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable 12M 3.0",
+        "type": "fixed",
+        "fixed": 9.9,
+        "rate": 0.154,
+        "rate_base": 0.26,
+        "fixed_base": 9.9,
+        "fixed_disc": 9.9,
+        "rate_disc": 0.154,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.106 €/kWh",
+        "duration": "12",
+        "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 22/09 έως τις 07/10/2026. Υφίσταται έκπτωση συνέπειας 0,106 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": false
+      },
+      {
         "prov": "PROTERGIA",
         "name": "Value Sure 12M 2.0",
         "type": "fixed",
@@ -1849,6 +1881,22 @@
         "duration": "12",
         "notes": "",
         "available": false
+      },
+      {
+        "prov": "VOLTON",
+        "name": "Volton Blue Flat 24M v2",
+        "type": "fixed",
+        "fixed": 13.9,
+        "rate": 0.159,
+        "rate_base": 0.28,
+        "fixed_base": 13.9,
+        "fixed_disc": 13.9,
+        "rate_disc": 0.159,
+        "has_discount": true,
+        "disc_cond": "Συνέπεια 43.21%",
+        "duration": "24",
+        "notes": "",
+        "available": true
       },
       {
         "prov": "ΖΕΝΙΘ",
