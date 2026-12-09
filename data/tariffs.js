@@ -1,5 +1,5 @@
 window.TARIFFS = {
-  "generated_at": "2026-12-08 15:51",
+  "generated_at": "2026-12-09 18:16",
   "source": "ΡΑΑΕΥ / energycost.gr",
   "is_sample": false,
   "regulated_estimate_eur_per_kwh": {
@@ -3533,6 +3533,22 @@ window.TARIFFS = {
         "available": false
       },
       {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable for Business Γ21 24Μ",
+        "type": "fixed",
+        "fixed": 14.9,
+        "rate": 0.149,
+        "rate_base": 0.26,
+        "fixed_base": 14.9,
+        "fixed_disc": 14.9,
+        "rate_disc": 0.149,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.111 €/kWh",
+        "duration": "24",
+        "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 01/10 έως τις 02/11/2026. Υφίσταται έκπτωση συνέπειας 0,111€/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": false
+      },
+      {
         "prov": "EUNICE",
         "name": "EUNICE Business Fair III (21,22,23)",
         "type": "fixed",
@@ -4285,6 +4301,22 @@ window.TARIFFS = {
         "available": false
       },
       {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable Zero for Business Γ21 24Μ",
+        "type": "fixed",
+        "fixed": 0.0,
+        "rate": 0.189,
+        "rate_base": 0.26,
+        "fixed_base": 0.0,
+        "fixed_disc": 0.0,
+        "rate_disc": 0.189,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.071 €/kWh",
+        "duration": "24",
+        "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 01/10 έως τις 02/11/2026. Υφίσταται έκπτωση συνέπειας 0,071 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": false
+      },
+      {
         "prov": "VOLTON",
         "name": "Volton Blue Flat 24M v2",
         "type": "fixed",
@@ -4330,6 +4362,22 @@ window.TARIFFS = {
         "disc_cond": "Έκπτωση συνέπειας 0.065 €/kWh",
         "duration": "12",
         "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 18/05/2026. έως τις 30/09/2026. Υφίσταται έκπτωση συνέπειας 0,065 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της σύμβασης και το πρώτο έτος της Διάρκειας Ανανέωσης.",
+        "available": false
+      },
+      {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable for Business Γ22-Γ23 24Μ",
+        "type": "fixed",
+        "fixed": 0.0,
+        "rate": 0.195,
+        "rate_base": 0.26,
+        "fixed_base": 0.0,
+        "fixed_disc": 0.0,
+        "rate_disc": 0.195,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.065 €/kWh",
+        "duration": "24",
+        "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 01/10 έως τις 02/11/2026. Υφίσταται έκπτωση συνέπειας 0,065 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
         "available": false
       },
       {
@@ -5967,6 +6015,22 @@ window.TARIFFS = {
         "available": true
       },
       {
+        "prov": "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+        "name": "Αέριο Οικιακό Πλήρες Extra",
+        "type": "float",
+        "fixed": 4.5,
+        "rate": 0.0919,
+        "rate_base": 0.0919,
+        "fixed_base": 4.5,
+        "fixed_disc": null,
+        "rate_disc": null,
+        "has_discount": false,
+        "disc_cond": "",
+        "duration": "24",
+        "notes": "Πολιτική Ορθής Χρήσης: έως 13 MWh ανά 12μηνο",
+        "available": true
+      },
+      {
         "prov": "ΕΛΙΝΟΙΛ",
         "name": "Gas On! Relax",
         "type": "float",
@@ -6189,6 +6253,38 @@ window.TARIFFS = {
         "duration": "Αορίστου Διάρκειας",
         "notes": "",
         "available": false
+      },
+      {
+        "prov": "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+        "name": "Αέριο Οικιακό Πλήρες",
+        "type": "float",
+        "fixed": 0.0,
+        "rate": 0.0979,
+        "rate_base": 0.0979,
+        "fixed_base": 0.0,
+        "fixed_disc": null,
+        "rate_disc": null,
+        "has_discount": false,
+        "disc_cond": "",
+        "duration": "12",
+        "notes": "",
+        "available": true
+      },
+      {
+        "prov": "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+        "name": "Αέριο Οικιακό Κουζίνα",
+        "type": "float",
+        "fixed": 0.0,
+        "rate": 0.0979,
+        "rate_base": 0.0979,
+        "fixed_base": 0.0,
+        "fixed_disc": null,
+        "rate_disc": null,
+        "has_discount": false,
+        "disc_cond": "",
+        "duration": "12",
+        "notes": "",
+        "available": true
       },
       {
         "prov": "PROTERGIA",
@@ -6764,6 +6860,22 @@ window.TARIFFS = {
         "rate_disc": 0.09431,
         "has_discount": true,
         "disc_cond": "Έκπτωση Power&Gas 0.002 €/KWh",
+        "duration": "12",
+        "notes": "",
+        "available": true
+      },
+      {
+        "prov": "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+        "name": "Αέριο Επαγγελματικό",
+        "type": "float",
+        "fixed": 0.0,
+        "rate": 0.0949,
+        "rate_base": 0.0949,
+        "fixed_base": 0.0,
+        "fixed_disc": null,
+        "rate_disc": null,
+        "has_discount": false,
+        "disc_cond": "",
         "duration": "12",
         "notes": "",
         "available": true
