@@ -1,5 +1,5 @@
 window.TARIFFS = {
-  "generated_at": "2026-12-09 18:16",
+  "generated_at": "2026-12-10 20:03",
   "source": "ΡΑΑΕΥ / energycost.gr",
   "is_sample": false,
   "regulated_estimate_eur_per_kwh": {
@@ -2280,6 +2280,22 @@ window.TARIFFS = {
         "disc_cond": "Έκπτωση συνέπειας 0.071 €/kWh",
         "duration": "12",
         "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 07/04/2026. έως τις 04/10/2026. Υφίσταται έκπτωση συνέπειας 0,071€/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της σύμβασης και το πρώτο έτος της Διάρκειας Ανανέωσης.",
+        "available": false
+      },
+      {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable Zero 24M",
+        "type": "fixed",
+        "fixed": 0.0,
+        "rate": 0.189,
+        "rate_base": 0.26,
+        "fixed_base": 0.0,
+        "fixed_disc": 0.0,
+        "rate_disc": 0.189,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.071€/kWh",
+        "duration": "24",
+        "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 05/10 έως τις 09/10/2026. Υφίσταται έκπτωση συνέπειας 0,071 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
         "available": false
       },
       {
