@@ -1,5 +1,5 @@
 window.TARIFFS = {
-  "generated_at": "2026-12-10 20:03",
+  "generated_at": "2026-12-11 21:16",
   "source": "ΡΑΑΕΥ / energycost.gr",
   "is_sample": false,
   "regulated_estimate_eur_per_kwh": {
@@ -2104,6 +2104,22 @@ window.TARIFFS = {
         "disc_cond": "",
         "duration": "12",
         "notes": "Από 10/04/2024 το προϊόν είναι μη εμπορικά διαθέσιμο. Η διάρκεια σύμβασης συμφωνείται έως 31/12/2024.",
+        "available": false
+      },
+      {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable 12M 4.0",
+        "type": "fixed",
+        "fixed": 9.9,
+        "rate": 0.169,
+        "rate_base": 0.26,
+        "fixed_base": 9.9,
+        "fixed_disc": 9.9,
+        "rate_disc": 0.169,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.091 €/kWh",
+        "duration": "12",
+        "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 07/10 έως τις 02/11/2026. Υφίσταται έκπτωση συνέπειας 0,091 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
         "available": false
       },
       {
