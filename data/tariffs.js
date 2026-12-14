@@ -1,5 +1,5 @@
 window.TARIFFS = {
-  "generated_at": "2026-12-11 21:16",
+  "generated_at": "2026-12-14 21:28",
   "source": "ΡΑΑΕΥ / energycost.gr",
   "is_sample": false,
   "regulated_estimate_eur_per_kwh": {
@@ -1048,6 +1048,22 @@ window.TARIFFS = {
         "disc_cond": "",
         "duration": "12",
         "notes": "",
+        "available": false
+      },
+      {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable Max 24M 2.0",
+        "type": "fixed",
+        "fixed": 15.9,
+        "rate": 0.129,
+        "rate_base": 0.26,
+        "fixed_base": 15.9,
+        "fixed_disc": 15.9,
+        "rate_disc": 0.129,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.131 €/kWh",
+        "duration": "24",
+        "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 09/10 έως τις 02/11/2026. Υφίσταται έκπτωση συνέπειας 0,131 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
         "available": false
       },
       {
@@ -2331,6 +2347,22 @@ window.TARIFFS = {
         "available": true
       },
       {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable Zero 24M 2.0",
+        "type": "fixed",
+        "fixed": 0.0,
+        "rate": 0.199,
+        "rate_base": 0.26,
+        "fixed_base": 0.0,
+        "fixed_disc": 0.0,
+        "rate_disc": 0.199,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.061 €/kWh",
+        "duration": "24",
+        "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 09/10 έως τις 02/11/2026. Υφίσταται έκπτωση συνέπειας 0,061 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": false
+      },
+      {
         "prov": "ΗΡΩΝ",
         "name": "Blue Simple More HOME",
         "type": "fixed",
@@ -2377,6 +2409,22 @@ window.TARIFFS = {
         "duration": "12",
         "notes": "Σε νέους πελάτες, προσφέρεται προωθητική ενέργεια όπου για τους πρώτους τρεις (3) μήνες εκπροσώπησης τα πάγια είναι μηδενικά.",
         "available": false
+      },
+      {
+        "prov": "NRG",
+        "name": "nrg fixed free",
+        "type": "fixed",
+        "fixed": 0.0,
+        "rate": 0.235,
+        "rate_base": 0.235,
+        "fixed_base": 0.0,
+        "fixed_disc": null,
+        "rate_disc": null,
+        "has_discount": false,
+        "disc_cond": "",
+        "duration": "24",
+        "notes": "",
+        "available": true
       },
       {
         "prov": "ENERWAVE",
@@ -5773,6 +5821,38 @@ window.TARIFFS = {
         "duration": "24",
         "notes": "Σταθερή Χρέωση για τους πρώτους 12 μήνες: 0,055 €/kWh | Κυμαινόμενη Χρέωση μετά τους 12 μήνες: Μαρ-25 0,05905 €/kWh",
         "available": false
+      },
+      {
+        "prov": "NRG",
+        "name": "nrg fixed GAS 24M",
+        "type": "fixed",
+        "fixed": 14.9,
+        "rate": 0.056,
+        "rate_base": 0.056,
+        "fixed_base": 14.9,
+        "fixed_disc": null,
+        "rate_disc": null,
+        "has_discount": false,
+        "disc_cond": "",
+        "duration": "24",
+        "notes": "Η εφαρμογή της Ρήτρας Πρόωρης Αποχώρησης αναστέλλεται έως την ενσωμάτωση της Οδηγίας (ΕΕ) 2024/1788 στην ελληνική έννομη τάξη",
+        "available": true
+      },
+      {
+        "prov": "ΗΡΩΝ",
+        "name": "GAS BLUE MORE HOME",
+        "type": "fixed",
+        "fixed": 14.9,
+        "rate": 0.056,
+        "rate_base": 0.056,
+        "fixed_base": 14.9,
+        "fixed_disc": null,
+        "rate_disc": null,
+        "has_discount": false,
+        "disc_cond": "",
+        "duration": "24",
+        "notes": "Η εφαρμογή της Ρήτρας Πρόωρης Αποχώρησης αναστέλλεται έως την ενσωμάτωση της Οδηγίας (ΕΕ) 2024/1788 στην ελληνική έννομη τάξη",
+        "available": true
       },
       {
         "prov": "PROTERGIA",
