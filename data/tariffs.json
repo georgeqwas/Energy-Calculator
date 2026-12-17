@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 21:28",
+  "generated_at": "2026-12-17 11:14",
   "source": "ΡΑΑΕΥ / energycost.gr",
   "is_sample": false,
   "regulated_estimate_eur_per_kwh": {
@@ -1883,6 +1883,22 @@
         "available": false
       },
       {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable Max 24M 3.0",
+        "type": "fixed",
+        "fixed": 16.9,
+        "rate": 0.159,
+        "rate_base": 0.28,
+        "fixed_base": 16.9,
+        "fixed_disc": 16.9,
+        "rate_disc": 0.159,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.121 €/kWh",
+        "duration": "24",
+        "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 05/11 έως και τις 26/11/2026. Υφίσταται έκπτωση συνέπειας 0,121 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": false
+      },
+      {
         "prov": "EUNICE",
         "name": "Home Secure",
         "type": "fixed",
@@ -2409,6 +2425,22 @@
         "duration": "12",
         "notes": "Σε νέους πελάτες, προσφέρεται προωθητική ενέργεια όπου για τους πρώτους τρεις (3) μήνες εκπροσώπησης τα πάγια είναι μηδενικά.",
         "available": false
+      },
+      {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable Zero 24M 3.0",
+        "type": "fixed",
+        "fixed": 0.0,
+        "rate": 0.229,
+        "rate_base": 0.28,
+        "fixed_base": 0.0,
+        "fixed_disc": 0.0,
+        "rate_disc": 0.229,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.051 €/kWh",
+        "duration": "24",
+        "notes": "Το προϊόν είναι εμπορικά διαθέσιμο από τις 04/11/2026. Υφίσταται έκπτωση συνέπειας 0,051 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": true
       },
       {
         "prov": "NRG",
@@ -4635,6 +4667,22 @@
         "duration": "12",
         "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 04/06/2025 έως και τις 18/03/2026. Απευθυνόταν σε παροχές Γ22-Γ23.",
         "available": false
+      },
+      {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable Zero for Business Γ21 24Μ 2.0",
+        "type": "fixed",
+        "fixed": 0.0,
+        "rate": 0.229,
+        "rate_base": 0.28,
+        "fixed_base": 0.0,
+        "fixed_disc": 0.0,
+        "rate_disc": 0.229,
+        "has_discount": true,
+        "disc_cond": "",
+        "duration": "24",
+        "notes": "Το προϊόν είναι εμπορικά διαθέσιμο από τις 05/11/2026. Υφίσταται έκπτωση συνέπειας 0,051 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": true
       },
       {
         "prov": "PROTERGIA",
