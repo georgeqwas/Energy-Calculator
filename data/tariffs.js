@@ -1,5 +1,5 @@
 window.TARIFFS = {
-  "generated_at": "2026-12-17 11:14",
+  "generated_at": "2026-12-21 12:14",
   "source": "ΡΑΑΕΥ / energycost.gr",
   "is_sample": false,
   "regulated_estimate_eur_per_kwh": {
@@ -4679,9 +4679,25 @@ window.TARIFFS = {
         "fixed_disc": 0.0,
         "rate_disc": 0.229,
         "has_discount": true,
-        "disc_cond": "",
+        "disc_cond": "Έκπτωση συνέπειας 0.051 €/kWh",
         "duration": "24",
         "notes": "Το προϊόν είναι εμπορικά διαθέσιμο από τις 05/11/2026. Υφίσταται έκπτωση συνέπειας 0,051 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": true
+      },
+      {
+        "prov": "ENERWAVE",
+        "name": "Reward Stable for Business Γ22-Γ23 24Μ 2.0",
+        "type": "fixed",
+        "fixed": 0.0,
+        "rate": 0.229,
+        "rate_base": 0.28,
+        "fixed_base": 0.0,
+        "fixed_disc": 0.0,
+        "rate_disc": 0.229,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση συνέπειας 0.051 €/kWh",
+        "duration": "24",
+        "notes": "Το προϊόν είναι εμπορικά διαθέσιμο από τις 17/11/2026. Υφίσταται έκπτωση συνέπειας 0,051 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
         "available": true
       },
       {
