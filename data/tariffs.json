@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 12:00",
+  "generated_at": "2026-12-23 11:48",
   "source": "ΡΑΑΕΥ / energycost.gr",
   "is_sample": false,
   "regulated_estimate_eur_per_kwh": {
@@ -4506,6 +4506,22 @@
         "disc_cond": "Έκπτωση συνέπειας 0.065 €/kWh",
         "duration": "24",
         "notes": "Το προϊόν ήταν εμπορικά διαθέσιμο από τις 01/10 έως τις 02/11/2026. Υφίσταται έκπτωση συνέπειας 0,065 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": false
+      },
+      {
+        "prov": "EUNICE",
+        "name": "SMALL BUSINESS SECURE 3.0",
+        "type": "fixed",
+        "fixed": 8.0,
+        "rate": 0.195,
+        "rate_base": 0.235,
+        "fixed_base": 8.0,
+        "fixed_disc": 8.0,
+        "rate_disc": 0.195,
+        "has_discount": true,
+        "disc_cond": "Έκπτωση Συνέπειας",
+        "duration": "Αορίστου Διάρκειας",
+        "notes": "",
         "available": false
       },
       {
