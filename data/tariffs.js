@@ -1,5 +1,5 @@
 window.TARIFFS = {
-  "generated_at": "2026-12-23 11:48",
+  "generated_at": "2026-12-24 11:53",
   "source": "ΡΑΑΕΥ / energycost.gr",
   "is_sample": false,
   "regulated_estimate_eur_per_kwh": {
@@ -4202,7 +4202,7 @@ window.TARIFFS = {
         "disc_cond": "Συνέπεια",
         "duration": "12",
         "notes": "",
-        "available": true
+        "available": false
       },
       {
         "prov": "ΔΕΗ",
@@ -4520,9 +4520,9 @@ window.TARIFFS = {
         "rate_disc": 0.195,
         "has_discount": true,
         "disc_cond": "Έκπτωση Συνέπειας",
-        "duration": "Αορίστου Διάρκειας",
+        "duration": "12",
         "notes": "",
-        "available": false
+        "available": true
       },
       {
         "prov": "VOLTON",
@@ -4666,7 +4666,7 @@ window.TARIFFS = {
         "disc_cond": "",
         "duration": "12",
         "notes": "",
-        "available": true
+        "available": false
       },
       {
         "prov": "VOLTON",
@@ -4746,6 +4746,22 @@ window.TARIFFS = {
         "disc_cond": "Έκπτωση συνέπειας 0.051 €/kWh",
         "duration": "24",
         "notes": "Το προϊόν είναι εμπορικά διαθέσιμο από τις 17/11/2026. Υφίσταται έκπτωση συνέπειας 0,051 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+        "available": true
+      },
+      {
+        "prov": "EUNICE",
+        "name": "SMALL BUSINESS SECURE NIGHT 3.0",
+        "type": "fixed",
+        "fixed": 8.0,
+        "rate": 0.24,
+        "rate_base": 0.24,
+        "fixed_base": 8.0,
+        "fixed_disc": null,
+        "rate_disc": null,
+        "has_discount": false,
+        "disc_cond": "",
+        "duration": "12",
+        "notes": "",
         "available": true
       },
       {
